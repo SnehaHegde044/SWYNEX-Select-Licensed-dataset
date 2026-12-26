@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid row accepted,5 valid fields present pass,pass,practice-data-working.csv row 2
+T02,Missing or empty input,Flag missing raw_count,Blank cell flagged,pass,Empty raw_count test row
+T03,Constraint violation,Reject negative raw_count,Negative value (-5) flagged,pass,Nagative raw_count test row
